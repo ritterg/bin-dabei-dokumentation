@@ -2,6 +2,11 @@
 
 # Neue Funktionen in bin-dabei.ch
 
+3.12.2026 – **Kalender-Abo mit Anmeldestatus**
+
+- Auf der Seite [Kalender abonnieren](/user/kalenderabo) gibt es neu einen **persönlichen Kalender mit Anmeldestatus**. Vor jedem kommenden Termin zeigt ein Zeichen deine Anmeldung: ✔ zugesagt, ✘ abgemeldet, ❏ noch nicht zugesagt.
+- Die bisherigen Kalender bleiben unverändert. Wer den Status sehen möchte, abonniert den neuen Link und löscht das alte Abo.
+
 30.10.2026 – **Anwesenheitsliste: Register als Zwischentitel**
 
 - Die [Liste zu einem Anlass](/user/anlassinformationen) zeigt neu vor jedem **Register** eine Zwischenzeile, solange sie nach Stimme sortiert ist. So siehst du auf einen Blick, wie gut ein Register besetzt ist. Instrumente ohne Register erscheinen unter ihrem eigenen Namen; Vereine ohne Register sehen die Liste wie bisher.
