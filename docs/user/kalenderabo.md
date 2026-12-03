@@ -20,7 +20,7 @@ Im **persönlichen Kalender mit Anmeldestatus** steht vor jedem kommenden Termin
 
 Vergangene und abgesagte Termine erhalten kein Zeichen.
 
-Kalenderprogramme holen ein Abonnement nur alle paar Stunden neu ab, manche (z.B. iCloud oder Google) bis zu einem Tag später. Nach einer An- oder Abmeldung zeigt dein Kalender deshalb eine Weile noch das alte Zeichen; massgebend ist immer bin-dabei.
+Je nach Kalenderprogramm kann es eine Weile dauern, bis eine Zu- oder Absage im Kalender erscheint. Massgebend ist immer bin-dabei.
 
 Wer bisher einen anderen Kalender abonniert hat, löscht dieses Abonnement und abonniert den Link mit Anmeldestatus neu, sonst erscheinen die Termine doppelt.
 
