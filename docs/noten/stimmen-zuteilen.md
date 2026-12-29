@@ -40,6 +40,7 @@ Ist er für deinen Verein aktiv, erscheint über der Tabelle der Knopf **«Verte
 - **Kombinierte Instrumente:** Nennt eine Datei zwei Instrumente (z.B. «Piccolo+Querflöte» oder «Oboe/Englischhorn»), wird sie **beiden** Registern vorgeschlagen.
 - **Schlüssel (T.C. / B.C.):** Ist ein Mitglied auf einen Schlüssel eingestellt (z.B. Instrument «Posaune BC»), erhält es nur diese Variante; ohne Angabe werden **beide** Varianten vorgeschlagen.
 - **Sinnvoller Ersatz:** Hat der Verein kein eigenes Cornet/Flügelhorn, gehen diese Stimmen an die **Trompeten**; fehlt das Tenorhorn, an die **Euphonien**; fehlen eigene Pauken-/Mallets-Spieler:innen, an die **Perkussion**. Gibt es eigene Spieler:innen dafür, bleibt es bei ihnen.
+- **Je nach Stück:** Hat ein Stück **keine Piccolo-Stimme**, bekommt die Piccolo-Spieler:in die **Flöte 1**. Gibt es beim Waldhorn **nur Horn 1 und 2** (keine 3. und 4. Stimme), bekommen **alle Hornist:innen beide Stimmen**.
 - **Partitur:** Die Partitur geht an die **Dirigent:in**.
 - **Nicht erkannte Dateien** werden nicht automatisch zugeteilt – die setzt du von Hand.
 - **Brass Band:** Funktioniert auch für Brass-Band-Besetzungen (Soprano/Solo/Repiano/2nd/3rd Cornet, Hörner, Baritone, Posaunen, Bässe) und erkennt die üblichen Kurzbezeichnungen in den Dateinamen (z.B. «Sop», «SoloCrn», «Flgh», «BassTrbn»). Kombinierte Stimmen wie «1st & 2nd Cornet» oder «Baritone 1&2» werden **beiden** Registern vorgeschlagen. Voraussetzung ist das Brass-Band-Benennungsprofil des Vereins.

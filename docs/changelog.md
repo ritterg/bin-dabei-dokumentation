@@ -2,6 +2,10 @@
 
 # Neue Funktionen in bin-dabei.ch
 
+29.12.2026 – **Stimmenzuteilung: Piccolo und Waldhorn**
+
+- Der Zuteilungsvorschlag in der [Stimmenzuteilung](/noten/stimmen-zuteilen) berücksichtigt neu die Besetzung des Stücks: Fehlt eine Piccolo-Stimme, erhält die Piccolo-Spieler:in die Flöte 1; gibt es nur Horn 1 und 2, erhalten alle Hornist:innen beide Stimmen.
+
 3.12.2026 – **Kalender-Abo mit Anmeldestatus**
 
 - Auf der Seite [Kalender abonnieren](/user/kalenderabo) gibt es neu einen **persönlichen Kalender mit Anmeldestatus**. Vor jedem kommenden Termin zeigt ein Zeichen deine Anmeldung: ✔ zugesagt, ✘ abgemeldet, ❏ noch nicht zugesagt.
