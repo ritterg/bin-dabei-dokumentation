@@ -4,7 +4,7 @@
 
 29.12.2026 – **Stimmenaufteilung: Stimmen nachträglich trennen**
 
-- Stecken bei der [Stimmenaufteilung](/noten/stimmenaufteilung) zwei Stimmen in einer PDF, trennst du sie neu direkt im Betrachter mit **«✂ Hier trennen»**. Der abgetrennte Teil erscheint als eigene Zeile und lässt sich wie gewohnt umbenennen. Zudem zeigt der Betrachter neu die **Seitenzahl** jeder Stimme, was solche Fälle schnell erkennen lässt.
+- Stecken bei der [Stimmenaufteilung](/noten/stimmenaufteilung) zwei Stimmen in einer PDF, trennst du sie neu direkt im Betrachter mit **«✂ Hier trennen»**. Der abgetrennte Teil erscheint als eigene Zeile; die KI liest ihn und schlägt seinen Namen vor. Zudem zeigt der Betrachter neu die **Seitenzahl** jeder Stimme, was solche Fälle schnell erkennen lässt.
 
 29.12.2026 – **Stimmenzuteilung: Piccolo und Waldhorn**
 
