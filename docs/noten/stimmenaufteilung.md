@@ -99,6 +99,9 @@ Was die Aufteilung dabei automatisch erledigt:
     Liest die KI eine mehrseitige Stimme versehentlich als zwei (z.B. «E Horn 2» und «Eb Horn 2»), gib einfach beiden dasselbe Instrument. Sobald zwei aufeinanderfolgende Zeilen identisch heissen, erscheint ein Häkchen **«↑ mit voriger zusammenführen»** (standardmässig angekreuzt). Beim Herunterladen werden die Teile dann zu **einer** PDF verbunden. Ein Hinweis über der Tabelle erinnert dich daran.
 
     Das gilt auch, wenn eine **einzelne Seite** fälschlich in eine obere und eine untere Hälfte zerschnitten wurde (passiert manchmal, wenn ein Instrument mitten in der Stimme wechselt): Gib beiden Hälften denselben Namen und führe sie zusammen – sie werden wieder zur **ganzen Originalseite**.
+
+!!! tip "Nicht getrennte Stimmen nachträglich aufteilen"
+    Stecken zwei Stimmen in **einer** PDF (z.B. Horn 1 und Horn 2), trennst du sie im **Betrachter**: Zwischen je zwei Seiten steht der Knopf **«✂ Hier trennen»**. Nach einer Rückfrage werden deine Änderungen gespeichert, und der hintere Teil erscheint als **neue Zeile direkt darunter** – vorerst mit demselben Namen. Benenne ihn in der Tabelle wie gewohnt um. Die Seitenzahl im Kopf des Betrachters hilft beim Erkennen: Hat eine Stimme deutlich mehr Seiten als die anderen, stecken oft zwei darin.
 ### Stimmen ansehen und drehen
 
 Statt jede Stimme einzeln als PDF zu öffnen, prüfst du sie im **Betrachter**: Klick auf **«Vorschau»** in einer Zeile. Nach unten scrollen zeigt alle Seiten dieser Stimme, mit **‹** und **›** – oder den Pfeiltasten – wechselst du zur vorherigen bzw. nächsten Stimme. So gehst du eine Aufteilung in einem Durchgang durch. Mit dem PDF-Symbol öffnest du eine Stimme bei Bedarf weiterhin als Datei.

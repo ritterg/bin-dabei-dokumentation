@@ -2,6 +2,10 @@
 
 # Neue Funktionen in bin-dabei.ch
 
+29.12.2026 – **Stimmenaufteilung: Stimmen nachträglich trennen**
+
+- Stecken bei der [Stimmenaufteilung](/noten/stimmenaufteilung) zwei Stimmen in einer PDF, trennst du sie neu direkt im Betrachter mit **«✂ Hier trennen»**. Der abgetrennte Teil erscheint als eigene Zeile und lässt sich wie gewohnt umbenennen. Zudem zeigt der Betrachter neu die **Seitenzahl** jeder Stimme, was solche Fälle schnell erkennen lässt.
+
 29.12.2026 – **Stimmenzuteilung: Piccolo und Waldhorn**
 
 - Der Zuteilungsvorschlag in der [Stimmenzuteilung](/noten/stimmen-zuteilen) berücksichtigt neu die Besetzung des Stücks: Fehlt eine Piccolo-Stimme, erhält die Piccolo-Spieler:in die Flöte 1; gibt es nur Horn 1 und 2, erhalten alle Hornist:innen beide Stimmen.
